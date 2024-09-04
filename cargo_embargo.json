@@ -1,9 +1,0 @@
-{
-  "run_cargo": false,
-  "package": {
-    "darling_core": {
-      "device_supported": false,
-      "host_first_multilib": true
-    }
-  }
-}
